@@ -8,5 +8,10 @@ if (elemento && elemento.localName === "audio"){
 }
 const listaDeTecla = document.querySelectorAll('.tecla');
 for(let contador = 0; contador<listaDeTecla.length; contador++){
-    const tecla = listaDeTecla[]
-}
+    const tecla = listaDeTecla[conta];
+    const efeito = tecla. classList[1];
+    const idAudio = '#som_${efeito}';
+    tecla.onclick = function(){
+        tocaSom(idAudio);
+    }
+    tecla.onclick
